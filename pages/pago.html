@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../assets/img/logo.png">
+    <title>Reserva - La Regatta</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.19/js/intlTelInput.min.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.19/css/intlTelInput.css" />
+    <link rel="stylesheet" href="../assets/css/pago.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="../assets/img/logo.png" alt="Logo La Regatta">
+        </div>
+        <h1>Sistema de Reservas</h1>
+        <nav class="navbar">
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="../index.html" class="nav-link">Inicio</a></li>
+                <li class="nav-item"><a href="#reservar" class="nav-link">Reservas</a></li>
+            </ul>
+        </nav>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </header>
+
+    <main>
+        <div class="paso paso-1" id="paso1" style="display: block;">
+            <h2 class="titulo-reserva">Tu reserva en La Regatta</h2>
+            <p class="resumen-reserva" id="resumen-reserva">Reservar una mesa para 1 personas domingo, 1 de junio de 2025, 18:30</p>
+            <a href="#" id="volver-atras" class="link-atras">ATRÁS</a>
+            
+            <p class="instruccion">Por favor, completar los datos de la persona o empresa a quien se emitirá la FACTURA</p>
+            <p class="instruccion" style="color: red;">NOTA: ¡ Verifique los datos obligatorios y registre la información requerida, esta no permite posterior cambio!</p>
+            
+            <form id="form-reserva">
+                <input type="text" id="nombre" placeholder="Nombre..." required>
+                <input type="text" id="apellido" placeholder="Apellido..." required>
+                <select id="tipo-documento" required>
+                    <option value="" disabled selected>Tipo de documento...</option>
+                    <option value="C">Cédula</option>
+                    <option value="N">NIT</option>
+                </select>    
+                <input type="text" id="identificacion" placeholder="Id..." required>
+                <div id="telefono-container">
+                    <input type="tel" id="telefono" placeholder="Número mobile..." required>
+                </div>
+                <input type="email" id="email" placeholder="E-mail..." required>
+                <textarea id="notas" placeholder="Notas/peticiones/alergias..."></textarea>
+                
+                <div class="terminos">
+                    <label>
+                        <input type="checkbox" id="aceptar-terminos" required>
+                        Acepto los términos y condiciones y la política de privacidad de La Regatta
+                    </label>
+                </div>
+                
+                <div class="terminos">
+                    <label>
+                        <input type="checkbox" id="recibir-comunicaciones">
+                        Me gustaría recibir comunicación de La Regatta sobre sus noticias y eventos
+                    </label>
+                </div>
+                
+                <button type="submit" class="boton-principal">RESERVAR LA REGATTA</button>
+            </form>
+        </div>
+
+        <div class="paso paso-2" id="paso2" style="display: none;">
+            <h2 class="titulo-reserva">¡Reserva Confirmada!</h2>
+            <div class="confirmacion-container">
+                <p>Tu reserva ha sido confirmada con el número:</p>
+                <p class="numero-reserva" id="numero-reserva"></p>
+                <p>Te hemos enviado un correo con los detalles de tu reserva.</p>
+                <button id="volver-inicio" class="boton-principal">Volver al inicio</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Restaurante La REGATTA. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="../assets/js/config.js"></script>
+    <script src="../assets/js/pago.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+</html>

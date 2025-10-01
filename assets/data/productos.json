@@ -1,0 +1,70 @@
+[
+    {
+    "id": 1,
+    "menu": {
+        "id": 1,
+        "nombre": "Desayuno Americano",
+        "categoria": "DESAYUNO",
+        "contenido": "Comienza tu día con nuestros desayunos tropicales, frutas frescas y café local.",
+        "imagen": "../assets/img/desayuno.jpg",
+        "precio_cupo": 14000,
+        "cupos_maximos": 10
+    },
+    "fecha": "2025-03-06",
+    "hora": "08:00:00",
+    "cupos_disponibles": 6,
+    "cupos_reservados": 4,
+    "estado": "PENDIENTE"
+    },
+    {
+    "id": 2,
+    "menu": {
+        "id": 2,
+        "nombre": "Almuerzo Vegetariano",
+        "categoria": "ALMUERZO",
+        "contenido": "Especialidades marinas y platos locales preparados con ingredientes frescos de la isla.",
+        "imagen": "../assets/img/almuerzo.jpg",
+        "precio_cupo": 15000,
+        "cupos_maximos": 15
+    },
+    "fecha": "2024-03-06",
+    "hora": "13:00:00",
+    "cupos_disponibles": 7,
+    "cupos_reservados": 8,
+    "estado": "PENDIENTE"
+    },
+    {
+    "id": 3,
+    "menu": {
+        "id": 3,
+        "nombre": "Cena Ligera",
+        "categoria": "CENA",
+        "contenido": "Una experiencia romántica bajo las estrellas con nuestro menú de degustación.",
+        "imagen": "../assets/img/cena.webp",
+        "precio_cupo": 17000,
+        "cupos_maximos": 12
+    },
+    "fecha": "2024-03-06",
+    "hora": "19:00:00",
+    "cupos_disponibles": 10,
+    "cupos_reservados": 2,
+    "estado": "PENDIENTE"
+    },
+    {
+    "id": 4,
+    "menu": {
+        "id": 4,
+        "nombre": "Buffet Especial",
+        "categoria": "EVENTO",
+        "contenido": "Celebraciones especiales, bodas o reuniones corporativas con vistas panorámicas.",
+        "imagen": "../assets/img/evento.jpg",
+        "precio_cupo": 50000,
+        "cupos_maximos": 30
+    },
+    "fecha": "2024-03-07",
+    "hora": "20:30:00",
+    "cupos_disponibles": 20,
+    "cupos_reservados": 10,
+    "estado": "PENDIENTE"
+    }
+]
